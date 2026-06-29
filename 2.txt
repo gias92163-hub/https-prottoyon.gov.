@@ -1,0 +1,3 @@
+<!-- লগইন ও রেজিস্টার বাটনে এই লিংক দাও -->
+<a href="login.html" class="...">লগইন</a>
+<a href="register.html" class="...">নিবন্ধন</a>

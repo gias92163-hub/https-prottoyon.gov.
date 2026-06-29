@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ড্যাশবোর্ড - প্রত্যয়ন</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100">
+  <div class="max-w-7xl mx-auto">
+    <!-- Top Bar -->
+    <div class="bg-green-700 text-white p-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold">প্রত্যয়ন ড্যাশবোর্ড</h1>
+      <div class="flex items-center gap-4">
+        <span>মোঃ আব্দুল্লাহ</span>
+        <button onclick="logout()" class="bg-red-500 px-5 py-2 rounded-xl text-sm">লগআউট</button>
+      </div>
+    </div>
+
+    <div class="p-8">
+      <h2 class="text-3xl font-bold mb-8">স্বাগতম, আব্দুল্লাহ!</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-3xl shadow">
+          <h3 class="font-semibold">মোট আবেদন</h3>
+          <p class="text-5xl font-bold text-green-600 mt-4">08</p>
+        </div>
+        <div class="bg-white p-6 rounded-3xl shadow">
+          <h3 class="font-semibold">অনুমোদিত সনদ</h3>
+          <p class="text-5xl font-bold text-green-600 mt-4">05</p>
+        </div>
+        <div class="bg-white p-6 rounded-3xl shadow">
+          <h3 class="font-semibold">বাকি আবেদন</h3>
+          <p class="text-5xl font-bold text-amber-500 mt-4">03</p>
+        </div>
+      </div>
+
+      <h3 class="text-2xl font-semibold mt-12 mb-6">নতুন সনদ আবেদন করুন</h3>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <button onclick="applyCert('চারিত্রিক')" class="bg-white p-6 rounded-3xl shadow hover:shadow-xl text-left">চারিত্রিক সনদ</button>
+        <button onclick="applyCert('বাসস্থান')" class="bg-white p-6 rounded-3xl shadow hover:shadow-xl text-left">বাসস্থান সনদ</button>
+        <button onclick="applyCert('আয়')" class="bg-white p-6 rounded-3xl shadow hover:shadow-xl text-left">আয়ের সনদ</button>
+        <button onclick="applyCert('অন্যান্য')" class="bg-white p-6 rounded-3xl shadow hover:shadow-xl text-left">অন্যান্য</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function applyCert(type) {
+      alert(`${type} সনদের আবেদন শুরু হচ্ছে... (ফর্ম খুলবে)`);
+    }
+    function logout() {
+      if(confirm("লগআউট করবেন?")) window.location.href = "login.html";
+    }
+  </script>
+</body>
+</html>
